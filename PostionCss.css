@@ -1,0 +1,39 @@
+body {
+  margin: 20px;
+  background-color: black;
+  color: white;
+}
+#outsideBox{
+  color:orange;
+  position: relative;
+  width: 400px;
+  height: 500px;
+  padding : 100px 100px;
+  margin : 0 auto;
+  margin-top :80px;
+  border : 2px solid white;
+  background-color: orange;
+  /*transform:translate(-50%,-50%);*/
+}
+#insideBox{
+  color:black;
+  position: absolute;
+  top:50%;
+  left: 50%;
+  /*margin: 0 auto;*/
+  transform:translate(-50%,-50%);
+  width: 400px;
+  height: 500px;
+  border : 2px solid white;
+  background-color: lightgreen;
+}
+p{
+  text-align: center;
+  font-size: 40px;
+}
+form{
+  margin-left: 30%;
+  margin-top: 100px;
+  font-size: 20px;
+}
+          
